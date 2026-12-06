@@ -1,0 +1,8 @@
+node_modules
+.vercel
+.env*
+app/build
+app/.dart_tool
+
+.vercel
+.env*

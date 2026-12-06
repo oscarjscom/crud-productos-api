@@ -1,0 +1,16 @@
+{
+  "name": "crud-productos-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API REST de productos (CRUD) para la app Flutter del laboratorio S15-S16",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@vercel/blob": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
